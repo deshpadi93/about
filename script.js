@@ -1,0 +1,1 @@
+const menu=document.querySelector('.menu');const nav=document.querySelector('#navlinks');menu?.addEventListener('click',()=>{nav.style.display=nav.style.display==='flex'?'none':'flex'});document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>{if(window.innerWidth<=760)nav.style.display='none'}));
